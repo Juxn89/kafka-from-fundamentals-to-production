@@ -6,7 +6,7 @@ lab, a Kafka 4.4 broker and a few Node 24 services in Docker Compose, with the a
 | Part | Article | Folder |
 |---|---|---|
 | 1 | *Topics, Partitions, and Consumer Groups* ([English](https://dev.to/jgomezdev/kafka-from-fundamentals-to-production-part-1-topics-partitions-and-consumer-groups-37cl), [español](https://dev.to/jgomezdev/kafka-de-los-fundamentos-a-produccion-parte-1-topics-particiones-y-grupos-de-consumidores-361g)) | [`part-1/`](part-1) |
-| 2 | *Building a Real Event Streaming Platform* | [`part-2/`](part-2) |
+| 2 | *Building a Real Event Streaming Platform* ([English](https://dev.to/jgomezdev/kafka-from-fundamentals-to-production-part-2-building-a-real-event-streaming-platform-2f3j), [español](https://dev.to/jgomezdev/kafka-de-los-fundamentos-a-produccion-parte-2-construir-una-plataforma-real-de-streaming-de-2ef5)) | [`part-2/`](part-2) |
 
 All you need is Docker with Compose. Node 24 on your machine is only for type-checking; the services run in
 `node:24-alpine`, because the client's prebuilt binaries stop at Node 24.
